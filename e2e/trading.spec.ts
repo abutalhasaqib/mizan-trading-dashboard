@@ -4,7 +4,7 @@ import { ready, signIn } from "./helpers";
 test("signed-out visitors are sent to sign in and returned afterwards", async ({ page }) => {
   await page.goto("/portfolio");
   await expect(page).toHaveURL(/\/login\?next=%2Fportfolio/);
-  await page.getByRole("button", { name: "Enter the demo" }).click();
+  await page.getByRole("button", { name: "Enter", exact: true }).click();
   await expect(page.getByRole("heading", { name: "Portfolio", level: 1 })).toBeVisible();
 });
 

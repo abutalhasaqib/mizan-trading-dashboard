@@ -365,7 +365,7 @@
     "badge": "Live demo · simulated market",
     "title": "A trading terminal built for speed and clarity.",
     "body": "Mizan is a working demo of a brokerage front end: streaming prices, an order book, order entry, portfolio tracking and alerts, in English and Arabic.",
-    "enter": "Enter the demo",
+    "enter": "Enter",
     "entering": "Opening your session…",
     "error": "The session could not be started. Check your connection and try again.",
     "noAccount": "No account or password needed. A guest session is created for you and lasts eight hours.",

@@ -95,7 +95,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:3000 and choose "Enter the demo".
+Open http://localhost:3000 and choose "Enter".
 
 No environment variables are needed locally. To set them anyway, copy `.env.example` to `.env.local`:
 

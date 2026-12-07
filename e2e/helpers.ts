@@ -7,7 +7,7 @@ export async function ready(page: Page) {
 
 export async function signIn(page: Page, path = "/") {
   await page.goto("/login");
-  await page.getByRole("button", { name: "Enter the demo" }).click();
+  await page.getByRole("button", { name: "Enter", exact: true }).click();
   await expect(page.getByRole("heading", { name: "Overview", level: 1 })).toBeVisible();
   if (path !== "/") await page.goto(path);
   await ready(page);
